@@ -332,8 +332,8 @@
     "Uranus_barycenter": {
       "targetname": null,
       "signature": {
-        "version": "1.2",
-        "source": "NASA/JPL Horizons API"
+        "source": "NASA/JPL Horizons API",
+        "version": "1.2"
       }
     },
     "Neptune_center": {
