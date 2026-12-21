@@ -2,8 +2,9 @@ name: Build daily ephemeris
 
 on:
   schedule:
-    # 16:00 UTC = 19:00 Moscow. Generate tomorrow's forecast data before the 21:00 post.
-    - cron: "0 16 * * *"
+    # 03:00 UTC = 06:00 Moscow. Build tomorrow's data well before the 21:00 post;
+    # GitHub scheduled workflows can start several hours later than their cron time.
+    - cron: "0 3 * * *"
   workflow_dispatch:
     inputs:
       target_date:
