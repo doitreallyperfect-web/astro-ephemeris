@@ -1,103 +1,132 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T10:00:35+00:00",
+  "generated_at_utc": "2026-12-25T10:05:20+00:00",
   "timezone": "Europe/Moscow",
-  "date": "2026-12-25",
-  "weekday": "пятница",
+  "date": "2026-12-26",
+  "weekday": "суббота",
   "calculation": {
     "source": "JPL DE440s via Skyfield",
     "coordinates": "geocentric apparent tropical ecliptic-of-date longitudes",
-    "position_timestamp_msk": "2026-12-25T12:00+03:00",
+    "position_timestamp_msk": "2026-12-26T12:00+03:00",
     "aspect_window_msk": [
-      "2026-12-25T00:00:00+03:00",
-      "2026-12-26T00:00:00+03:00"
+      "2026-12-26T00:00:00+03:00",
+      "2026-12-27T00:00:00+03:00"
     ],
     "aspect_search_step_minutes": 30,
     "note": "Planetary positions are calculated values; interpretive text is not generated here."
   },
   "moon": {
-    "phase_approximation": "полнолуние",
-    "elongation_from_sun_deg": 198.7371
+    "phase_approximation": "убывающая Луна (между полнолунием и последней четвертью)",
+    "elongation_from_sun_deg": 212.7749
   },
   "positions": {
     "Sun": {
-      "longitude": 273.570613,
+      "longitude": 274.589073,
       "sign": "Козерог",
-      "degree_in_sign": 3.5706,
-      "daily_motion_deg_per_day": 1.018402,
+      "degree_in_sign": 4.5891,
+      "daily_motion_deg_per_day": 1.01852,
       "retrograde": false
     },
     "Moon": {
-      "longitude": 112.307719,
-      "sign": "Рак",
-      "degree_in_sign": 22.3077,
-      "daily_motion_deg_per_day": 15.18819,
+      "longitude": 127.364008,
+      "sign": "Лев",
+      "degree_in_sign": 7.364,
+      "daily_motion_deg_per_day": 14.902115,
       "retrograde": false
     },
     "Mercury": {
-      "longitude": 269.38523,
-      "sign": "Стрелец",
-      "degree_in_sign": 29.3852,
-      "daily_motion_deg_per_day": 1.573103,
+      "longitude": 270.960255,
+      "sign": "Козерог",
+      "degree_in_sign": 0.9603,
+      "daily_motion_deg_per_day": 1.576987,
       "retrograde": false
     },
     "Venus": {
-      "longitude": 227.044736,
+      "longitude": 227.992979,
       "sign": "Скорпион",
-      "degree_in_sign": 17.0447,
-      "daily_motion_deg_per_day": 0.943488,
+      "degree_in_sign": 17.993,
+      "daily_motion_deg_per_day": 0.952939,
       "retrograde": false
     },
     "Mars": {
-      "longitude": 158.879512,
+      "longitude": 159.058049,
       "sign": "Дева",
-      "degree_in_sign": 8.8795,
-      "daily_motion_deg_per_day": 0.183437,
+      "degree_in_sign": 9.058,
+      "daily_motion_deg_per_day": 0.1736,
       "retrograde": false
     },
     "Jupiter": {
-      "longitude": 146.776422,
+      "longitude": 146.734841,
       "sign": "Лев",
-      "degree_in_sign": 26.7764,
-      "daily_motion_deg_per_day": -0.039984,
+      "degree_in_sign": 26.7348,
+      "daily_motion_deg_per_day": -0.043178,
       "retrograde": true
     },
     "Saturn": {
-      "longitude": 8.120226,
+      "longitude": 8.147283,
       "sign": "Овен",
-      "degree_in_sign": 8.1202,
-      "daily_motion_deg_per_day": 0.02618,
+      "degree_in_sign": 8.1473,
+      "daily_motion_deg_per_day": 0.027934,
       "retrograde": false
     },
     "Uranus": {
-      "longitude": 62.516619,
+      "longitude": 62.482749,
       "sign": "Близнецы",
-      "degree_in_sign": 2.5166,
-      "daily_motion_deg_per_day": -0.034118,
+      "degree_in_sign": 2.4827,
+      "daily_motion_deg_per_day": -0.033619,
       "retrograde": true
     },
     "Neptune": {
-      "longitude": 1.657911,
+      "longitude": 1.665436,
       "sign": "Овен",
-      "degree_in_sign": 1.6579,
-      "daily_motion_deg_per_day": 0.007248,
+      "degree_in_sign": 1.6654,
+      "daily_motion_deg_per_day": 0.007801,
       "retrograde": false
     },
     "Pluto": {
-      "longitude": 304.160408,
+      "longitude": 304.188702,
       "sign": "Водолей",
-      "degree_in_sign": 4.1604,
-      "daily_motion_deg_per_day": 0.02819,
+      "degree_in_sign": 4.1887,
+      "daily_motion_deg_per_day": 0.028397,
       "retrograde": false
     }
   },
   "exact_aspects": [
     {
       "planet_1": "Moon",
-      "planet_2": "Venus",
+      "planet_2": "Neptune",
       "aspect": "трин",
-      "exact_time_msk": "2026-12-25T03:09:22+03:00"
+      "exact_time_msk": "2026-12-26T02:51:24+03:00"
+    },
+    {
+      "planet_1": "Moon",
+      "planet_2": "Uranus",
+      "aspect": "секстиль",
+      "exact_time_msk": "2026-12-26T04:11:06+03:00"
+    },
+    {
+      "planet_1": "Moon",
+      "planet_2": "Pluto",
+      "aspect": "оппозиция",
+      "exact_time_msk": "2026-12-26T06:53:19+03:00"
+    },
+    {
+      "planet_1": "Moon",
+      "planet_2": "Saturn",
+      "aspect": "трин",
+      "exact_time_msk": "2026-12-26T13:15:52+03:00"
+    },
+    {
+      "planet_1": "Mercury",
+      "planet_2": "Neptune",
+      "aspect": "квадрат",
+      "exact_time_msk": "2026-12-26T22:46:48+03:00"
     }
   ],
-  "moon_ingresses": []
+  "moon_ingresses": [
+    {
+      "to_sign": "Лев",
+      "exact_time_msk": "2026-12-26T00:12:15+03:00"
+    }
+  ]
 }
